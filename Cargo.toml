@@ -1,11 +1,12 @@
 [package]
 name = "openmp-reducer"
-version = "0.2.6"
+version = "0.3.0"
 edition = "2024"
 description = "OpenMP-style reducers"
 repository = "https://github.com/vigna/openmp-reducer-rs"
 license = "Apache-2.0 OR MIT"
 readme = "README.md"
+exclude = [".cargo"]
 keywords = ["reducer", "concurrency"]
 categories = ["concurrency"]
 authors = [
